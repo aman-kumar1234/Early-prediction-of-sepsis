@@ -1,0 +1,6 @@
+COMPLETED
+Finished: 2026-11-20T20:54:40.0454455+05:30
+Training completed successfully.
+
+Model and metrics are saved in artifacts\.
+Log: logs\training_current_20261120.log

@@ -1,0 +1,1 @@
+This model was trained from the foreground local run started on 2026-11-20. The run completed successfully. Full validation and test metrics are in artifacts\metrics.json; model is artifacts\sepsis_model.joblib.

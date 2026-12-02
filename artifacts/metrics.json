@@ -1,0 +1,103 @@
+{
+  "description": "Hourly-row classification; patient-level train/validation/test separation.",
+  "split_patient_counts": {
+    "train": 24201,
+    "validation": 8067,
+    "test": 8068
+  },
+  "validation_threshold_selection": "Threshold chosen to maximize validation F1 over 0.01..0.99.",
+  "validation": {
+    "rows": 310740,
+    "positive_rows": 5537,
+    "threshold": 0.8300000000000001,
+    "average_precision_pr_auc": 0.10558642119257508,
+    "roc_auc": 0.8100793593555198,
+    "precision": 0.1399670052965182,
+    "recall_sensitivity": 0.29113238215640236,
+    "f1": 0.1890465579922599,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        295298,
+        9905
+      ],
+      [
+        3925,
+        1612
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.9868826928411252,
+        "recall": 0.9675461905682448,
+        "f1-score": 0.9771187870806352,
+        "support": 305203.0
+      },
+      "1": {
+        "precision": 0.1399670052965182,
+        "recall": 0.29113238215640236,
+        "f1-score": 0.1890465579922599,
+        "support": 5537.0
+      },
+      "accuracy": 0.9554933384823325,
+      "macro avg": {
+        "precision": 0.5634248490688217,
+        "recall": 0.6293392863623235,
+        "f1-score": 0.5830826725364475,
+        "support": 310740.0
+      },
+      "weighted avg": {
+        "precision": 0.9717917095047846,
+        "recall": 0.9554933384823325,
+        "f1-score": 0.9630763209273804,
+        "support": 310740.0
+      }
+    }
+  },
+  "test": {
+    "rows": 310997,
+    "positive_rows": 5247,
+    "threshold": 0.8300000000000001,
+    "average_precision_pr_auc": 0.09498251814655753,
+    "roc_auc": 0.8122623158411121,
+    "precision": 0.12619879896029398,
+    "recall_sensitivity": 0.26834381551362685,
+    "f1": 0.171665447451841,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        296001,
+        9749
+      ],
+      [
+        3839,
+        1408
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.9871965048025614,
+        "recall": 0.9681144726083402,
+        "f1-score": 0.9775623771858848,
+        "support": 305750.0
+      },
+      "1": {
+        "precision": 0.12619879896029398,
+        "recall": 0.26834381551362685,
+        "f1-score": 0.171665447451841,
+        "support": 5247.0
+      },
+      "accuracy": 0.9563082602082978,
+      "macro avg": {
+        "precision": 0.5566976518814277,
+        "recall": 0.6182291440609835,
+        "f1-score": 0.5746139123188629,
+        "support": 310997.0
+      },
+      "weighted avg": {
+        "precision": 0.9726701429323363,
+        "recall": 0.9563082602082978,
+        "f1-score": 0.9639656505605008,
+        "support": 310997.0
+      }
+    }
+  }
+}
